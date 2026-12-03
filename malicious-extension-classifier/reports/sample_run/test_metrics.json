@@ -1,0 +1,30 @@
+{
+  "model": "RandomForest",
+  "threshold": 0.6639984717645001,
+  "roc_auc": 0.9537459093034129,
+  "pr_auc": 0.9406365784222956,
+  "f1": 0.9421487603305785,
+  "precision": 0.9661016949152542,
+  "recall": 0.9193548387096774,
+  "false_positive_rate": 0.014492753623188406,
+  "confusion_matrix": [
+    [
+      272,
+      4
+    ],
+    [
+      10,
+      114
+    ]
+  ],
+  "signature_comparison": {
+    "signature_recall": 0.5564516129032258,
+    "ml_recall": 0.9193548387096774,
+    "combined_recall": 0.9193548387096774,
+    "signature_fpr": 0.0036231884057971015,
+    "combined_fpr": 0.014492753623188406,
+    "malicious_caught_only_by_ml": 45,
+    "malicious_caught_only_by_signatures": 0,
+    "malicious_in_test": 124
+  }
+}
